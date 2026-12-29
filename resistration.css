@@ -1,0 +1,56 @@
+#form {
+    height: 280px;
+    background-color:beige;
+    width: 350px;
+    border-radius: 5px;
+    border-color: brown;
+    border-style:groove;
+    align-items: center;
+    row-gap: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+   
+    
+}
+.first {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+   text-align: center;
+   
+}
+.second {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 12px;
+    color: grey;
+}
+#name {
+    width: 250px;
+    margin-left: 10px;
+    
+}
+#email {
+     width: 250px;
+    margin-left: 10px;
+}
+#subject {
+    width: 250px;
+    margin-left: 10px;
+    
+}
+#Your {
+    width: 250px;
+    margin-left: 10px;
+    align-items: center;
+    justify-content: center;
+}
+#send{
+    width: 258px;
+    margin-left: 10px;
+    align-items: center;
+    justify-content: center;
+    background-color: brown;
+    border-color: brown;
+    border-style: solid;
+}
